@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+motor
+pymongo
+groq
+sentence-transformers
+faiss-cpu
+Pillow
+ImageHash
+pydantic
+python-dotenv
+pytesseract
